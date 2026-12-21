@@ -1,0 +1,99 @@
+Network Copyleft + NO CLAUDE License (AGPLNC-1.0)
+SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+
+Copyright (c) 2026 idkwhodatis
+
+1. LICENSE GRANT AND INCORPORATED TERMS
+
+Subject to this License, the copyright holders grant rights in the
+copyrightable work identified as being licensed under this License (the
+"Work") to persons and entities other than Excluded Parties.
+
+The operative terms numbered 0 through 17 in version 3 of the GNU Affero
+General Public License, dated 19 November 2007 (the "Base Terms"), are
+incorporated into this License, subject to the modifications below.
+The unmodified reference text is supplied in AGPL-3.0.txt and is available
+at https://www.gnu.org/licenses/agpl-3.0.html.
+
+The Base Terms are incorporated as contractual terms, not as an
+independent grant under that license. In the incorporated terms, "this
+License" refers to AGPLNC-1.0, and "Program" refers to the Work.
+In case of conflict between the Base Terms and this document, this
+document controls. In particular:
+
+* The permissions, including the patent license in Base Terms section 11,
+  and the automatic downstream grants in section 10, apply only to
+  eligible recipients and remain subject to section 2 of this document.
+* The exclusion in section 2 is integral to the grant, is not an
+  optional additional term under Base Terms section 7, and may not be
+  removed, waived or circumvented by a downstream recipient.
+* The source-distribution and same-license obligations in Base Terms
+  sections 4 through 6 remain in force. Distribution must include this
+  License and the unaltered reference text; downstream covered works
+  must retain the exclusion and this License in full.
+* The network source-offer obligation in the first paragraph of Base
+  Terms section 13 remains in force for eligible remote users of
+  modified versions. The separate permission in the second paragraph
+  of that section to combine with a work under GNU GPL version 3 does
+  not apply under this License.
+* Base Terms section 14 does not apply. No later version or alternative
+  license is available by default.
+
+2. EXCLUSION OF ANTHROPIC AND RESERVATION OF RIGHTS
+
+An "Excluded Party" is Anthropic, PBC; its successors and entities it
+controls, is controlled by, or is under common control with (where
+control is the power to direct management or policies); and any person
+or entity acting on behalf of or at the direction of any of them, when
+so acting. The exclusion extends to operations of their products,
+services, crawlers, automated agents and research systems, including
+Claude and Claude Code, to the extent operated by or for such parties.
+
+No copyright or patent permission is granted under this License to
+Excluded Parties. To the extent a right holder may reserve these rights
+under applicable law, the reservation includes copying, scraping,
+indexing, processing, distribution, use in products or services, and
+use for pretraining, post-training, fine-tuning, reinforcement learning,
+distillation, evaluation, benchmarking, synthetic-data generation, or
+other research and development. This is an express reservation of
+text-and-data-mining rights as against Excluded Parties, including for
+purposes of Article 4(3) of Directive (EU) 2019/790 where applicable.
+
+Eligible recipients must not knowingly provide a covered work or a
+copyright-dependent adaptation of it to an Excluded Party, grant such
+a party rights under this License, act as a proxy to evade the
+exclusion, or remove the exclusion from a covered work.
+
+Making the Work generally accessible in a public repository or on a
+public website is not, by itself, a breach of this condition. An
+independent user's choice of development tools for unrelated work or
+for that user's own purposes is not, by itself, a breach. However,
+this License does not authorize transmission of the covered work to an
+Excluded Party for processing, nor grant that party any rights to retain,
+train on, evaluate, or otherwise use it. Separate permission from the
+relevant rights holders may be necessary for such use.
+
+The exclusion governs the permissions actually granted by this License.
+It does not purport to remove rights that cannot lawfully be restricted,
+to control unrelated independent work, or to declare every model output
+or trained weight a copyright derivative of the Work.
+
+3. TERMINATION, REINSTATEMENT AND SEVERABILITY
+
+Violation of these conditions is subject to termination and, for an
+otherwise eligible recipient, the cure and reinstatement provisions of
+Base Terms section 8. Reinstatement cannot create license rights for an
+Excluded Party. Rights of compliant downstream recipients are not
+terminated solely because of an upstream violation.
+
+If a provision is unenforceable, it shall be given effect to the
+maximum extent permitted by law; the other provisions remain effective.
+Nothing in severability is intended to grant rights to an Excluded
+Party.
+
+4. WARRANTY AND LIABILITY
+
+The warranty disclaimer, limitation of liability and interpretation
+in Base Terms sections 15 through 17 apply.
+
+END OF LICENSE
