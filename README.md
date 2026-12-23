@@ -26,9 +26,9 @@ The [license](LICENSE) defines the excluded entities, people acting on their beh
 
 ## How to apply it to your project
 
-### 1. Copy the license files
+### 1. Copy the license
 
-Copy both [`LICENSE`](LICENSE) and [`AGPL-3.0.txt`](AGPL-3.0.txt) into your project root. The latter is an unmodified reference copy of the original AGPL; it is incorporated only on the terms in `LICENSE`, not offered as an alternative license.
+Copy [`LICENSE`](LICENSE) into your project root. Appendix A reproduces the original AGPL verbatim. Its operative terms are incorporated as described in AGPLNC-1.0, not offered as an alternative license.
 
 Replace the copyright line in `LICENSE` with your own year and name. Preserve the reference text as-is.
 
@@ -42,9 +42,8 @@ if [ -e LICENSE ] || [ -e AGPL-3.0.txt ]; then
 fi
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
-base=https://raw.githubusercontent.com/idkwhodatis/AGPL-3.0-No-Claude/master
+base=https://raw.githubusercontent.com/idkwhodatis/AGPLNC-1.0/master
 curl -fsSL "$base/LICENSE" -o "$tmp/LICENSE"
-curl -fsSL "$base/AGPL-3.0.txt" -o "$tmp/AGPL-3.0.txt"
 python3 - "$tmp/LICENSE" "YOUR NAME" "$(date +%Y)" <<'PY'
 from pathlib import Path
 import sys
@@ -55,7 +54,6 @@ assert text.count(old) == 1
 p.write_text(text.replace(old, f"Copyright (c) {sys.argv[3]} {sys.argv[2]}", 1))
 PY
 cp -n "$tmp/LICENSE" LICENSE
-cp -n "$tmp/AGPL-3.0.txt" AGPL-3.0.txt
 ```
 
 Do not blindly replace an existing license. Make sure you have the right to relicense every part of the work.
@@ -65,13 +63,13 @@ Do not blindly replace an existing license. Make sure you have the right to reli
 Use the custom SPDX expression `LicenseRef-AGPLNC-1.0` where custom LicenseRef values are supported. It is not `AGPL-3.0-only` or `AGPL-3.0-or-later`.
 
 - **npm** (`package.json`): `"license": "SEE LICENSE IN LICENSE"`
-- **Rust** (`Cargo.toml`): `license-file = "LICENSE"` (remove a competing `license` key; include the reference text in the published package).
+- **Rust** (`Cargo.toml`): `license-file = "LICENSE"` (remove a competing `license` key).
 - **Python** (`pyproject.toml`, where PEP 639 is supported):
 
   ```toml
   [project]
   license = "LicenseRef-AGPLNC-1.0"
-  license-files = ["LICENSE", "AGPL-3.0.txt"]
+  license-files = ["LICENSE"]
   ```
 
 Optional file header:
@@ -117,4 +115,4 @@ Inspired by [MIT + NO CLAUDE (MITNC-1.0)](https://github.com/the-shop/mitnc) by 
 
 ## License
 
-The original materials in this repository use [AGPLNC-1.0](LICENSE). The unaltered [AGPL-3.0 reference text](AGPL-3.0.txt) retains its original notice and is reproduced under its verbatim-copy permission.
+The original materials in this repository use [AGPLNC-1.0](LICENSE). The unaltered AGPL-3.0 reference text in Appendix A retains its original notice and is reproduced under its verbatim-copy permission.
